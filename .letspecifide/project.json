@@ -1,0 +1,11 @@
+{
+  "id": "d71916c5-2cdf-41ee-a824-a3d7fbcc0e36",
+  "name": "letspecifidea-engineering",
+  "description": "",
+  "externals": [],
+  "autoPropose": true,
+  "governance": {
+    "path": "../letspecifidea-engineering",
+    "part": "repo-product"
+  }
+}
